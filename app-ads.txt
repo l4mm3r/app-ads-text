@@ -1,0 +1,2 @@
+#Para Google AdMob
+google.com, pub-9317756714421351, DIRECT, f08c47fec0942fa0
